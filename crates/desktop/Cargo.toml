@@ -1,6 +1,6 @@
 [package]
 name = "newfoundsync"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2021"
 # Floor, not the pin (that is rust-toolchain.toml): eframe 0.34 needs 1.92.
 rust-version = "1.92"
